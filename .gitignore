@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+
+# Never commit camera firmware, SD-card images or build artefacts.
+# Stock Nikon firmware and NOR dumps must not appear in this repository.
+*.bin
+*.BIN
+*.bi
+*.afi
+*.tar
+*.tar.*
+*.zip
+*.img
+out/
+dist/
+bundles/
+cards/
+
+# Logs and local reports
+*.log
+Z50REPORT.TXT
+KERNLOG.TXT
+
+# OS junk
+Thumbs.db
+.DS_Store

@@ -1,0 +1,17 @@
+{
+  "memory_survey": "mv10/docs/20-SAPP-AUDIT-RU.md, resume-r5 on camera (18.11.2026): with the DSC BootLoader DDR set-up only 0xA0000000-0xDFFFFFFF answers the 32-point scan; resume-r4 copied and verified 7 MiB at 0xCC400000 in it and jumped. The bootloader keeps its own state in on-chip SRAM, nothing of it lives in this window.",
+  "reserved": [
+    {
+      "base": "0xdfc00000",
+      "size": "0x400000",
+      "owner": "linux-r13 LCD planes: UI colour (simple-framebuffer), alpha, live-view Y/UV",
+      "evidence": "S70L stock dump 2026-11-21: UI layer 0x20146000 fmt 0x00030006 720x480 stride 1440, alpha stride 720"
+    }
+  ],
+  "placement": {
+    "zImage": "0xa2000000",
+    "kernel": "0xa0008000",
+    "dtb": "0xa8000000",
+    "initramfs": "0xa8100000"
+  }
+}
