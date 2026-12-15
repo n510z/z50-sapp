@@ -51,4 +51,4 @@
 
 19 тестов Unicorn: порядок шагов (счётчик → GIC → четыре вызова с нужными аргументами, стеком 0x04008F00 и замаскированными IRQ/FIQ → 0x854 → питание карты → прыжок), 0xa838/0x10020394/пролог WN не вызываются, отметки 2…8, B…E с верными суммами, лог «по возможности» (при отказе карты запуск продолжается), запуск из новой копии после обнуления DDR моделью, MMU/TTBR0/дескрипторы/второе ядро, код 8. Байты 0x10020394 закреплены тестом. Функции бутлоадера и прошивки **смоделированы**.
 
-Исходники: `mv10/apps/fwpatch/build_sapp_filelog.py` (`resume_asm`), `test_sapp_filelog.py`. Исходники r2 — `../resume-r2/src/`.
+Исходники: [`mv10/apps/fwpatch/build_sapp_filelog.py`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/apps/fwpatch/build_sapp_filelog.py) (`resume_asm`), `test_sapp_filelog.py`. Исходники r2 — `../resume-r2/src/`.

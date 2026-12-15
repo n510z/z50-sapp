@@ -2,7 +2,7 @@
 
 [English version](18-exmcu-power.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\mv10\docs\18-EXMCU-POWER-RU.md, 2026-11-17.
+> Архивный документ. Первоисточник: [`Z:\proshivka\mv10\docs\18-EXMCU-POWER-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/18-EXMCU-POWER-RU.md), 2026-11-17.
 
 
 Дата: 2026-11-17. Классы: **[STATIC]** статика (адреса — доказательство), **[UNI]** Unicorn-исполнение.
@@ -124,4 +124,4 @@ arg=1 → сброс. При вставке АКБ C9 и F-банк подним
 
 ## Первоисточники
 
-- `<workspace>` — рабочее пространство исследований `Z:\proshivka` (в репозиторий не входит).
+- `<workspace>` — рабочее пространство исследований [`Z:\proshivka`](https://github.com/n510z/z50-open-gate/blob/main/collection/README.ru.md) (в репозиторий не входит).

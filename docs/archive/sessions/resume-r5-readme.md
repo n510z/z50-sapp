@@ -41,4 +41,4 @@ If the screen appeared — **flash nothing**, report first.
 
 20 Unicorn tests: marks 2…6, 0x20…0x3F, 0x40, 7, 8; with "dead" points 17 and 30 — correct masks and the first bad address, the start continues; the rest as in r4. The filelog-r3 diagnostic build is pinned by hash.
 
-Sources: `mv10/apps/fwpatch/build_sapp_filelog.py` (`ddr_scan`, `resume_asm`), `test_sapp_filelog.py`, `read_sapp_filelog.py`. The r4 sources — `../resume-r4/src/`.
+Sources: [`mv10/apps/fwpatch/build_sapp_filelog.py`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/apps/fwpatch/build_sapp_filelog.py) (`ddr_scan`, `resume_asm`), `test_sapp_filelog.py`, `read_sapp_filelog.py`. The r4 sources — `../resume-r4/src/`.

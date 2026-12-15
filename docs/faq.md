@@ -97,5 +97,5 @@ blind flash/rollback cycles (~70 of them) were declared unacceptable, see
 
 ## Provenance
 
-workspace: Z:\proshivka\mv10\docs\19-BRICK-RECOVERY-RU.md (the "does not power on" diagnosis
-ladder), Z:\proshivka\mv10\docs\ (docs 17/18/20), the resume-r1…r13 series (November 2026).
+workspace: [`mv10/docs/19-BRICK-RECOVERY-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/19-BRICK-RECOVERY-RU.md) (the "does not power on" diagnosis
+ladder), [`Z:\proshivka\mv10\docs\`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/docs) (docs 17/18/20), the resume-r1…r13 series (November 2026).

@@ -36,4 +36,4 @@
 
 20 тестов Unicorn: кэш команд включён уже при 0xa838; фазы 1 → 2 → 3 → 4; почтовый ящик второго ядра (адрес монитора | 1, 0xBABEBABE); второе ядро мигает в фазах 1 и 2 и входит в прошивку (MMU, TTBR0 = 0xCC430000) в фазе 4; остальное как в r6. Диагностика filelog-r3 закреплена по хешу. Работа второго ядра на камере ранее не проверялась.
 
-Исходники: `mv10/apps/fwpatch/build_sapp_filelog.py` (`resume_asm`, `led_monitor`), `test_sapp_filelog.py`. Исходники r6 — `../resume-r6/src/`.
+Исходники: [`mv10/apps/fwpatch/build_sapp_filelog.py`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/apps/fwpatch/build_sapp_filelog.py) (`resume_asm`, `led_monitor`), `test_sapp_filelog.py`. Исходники r6 — `../resume-r6/src/`.

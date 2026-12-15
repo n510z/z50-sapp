@@ -59,8 +59,8 @@ Starting: **Playback + Menu + OK while inserting the battery**. Watch until a re
 
 13 Unicorn tests (`tests.json`): real SAPP and second-stage instructions; ROM, controller and card are **simulated** (SDHC and SDSC), the LED loops are shortened. Verified: the re-initialization order, all failure codes 1–3 and 5–7, SDSC addressing with line reset, the prohibition of writing to a sector with foreign data, no writing to NOR, SAPP.BIN size < 512 bytes.
 
-Sources: `mv10/apps/fwpatch/build_sapp_filelog.py`, `sapp_pio_log.py`, `test_sapp_filelog.py`. The r1/r2 sources are in `../filelog-r1/src/`, `../filelog-r2/src/`.
+Sources: [`mv10/apps/fwpatch/build_sapp_filelog.py`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/apps/fwpatch/build_sapp_filelog.py), `sapp_pio_log.py`, `test_sapp_filelog.py`. The r1/r2 sources are in `../filelog-r1/src/`, `../filelog-r2/src/`.
 
 ## Provenance
 
-- `<workspace>` — the research workspace `Z:\proshivka` (not included in the repository).
+- `<workspace>` — the research workspace [`Z:\proshivka`](https://github.com/n510z/z50-open-gate/blob/main/collection/README.md) (not included in the repository).

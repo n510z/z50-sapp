@@ -57,8 +57,8 @@ The marks in the file are the same as in r1: 2 → 0x12 → 3 → 4 → 5 → 6,
 
 11 Unicorn tests (`tests.json`): real SAPP and second-stage instructions; ROM functions and SDHCI are **simulated**, the LED loops are shortened (only these constants differ). Verified: the re-initialization order matches the bootloader, the LED codes for success and for each failure, no writing is performed with a foreign marker/command, file ≤ 511 bytes. The very fact that the card will come up after deinitialization can only be proven by the camera.
 
-Sources: `mv10/apps/fwpatch/build_sapp_filelog.py`, `test_sapp_filelog.py`, `sapp_pio_log.py`. The r1 sources are preserved in `../filelog-r1/src/`.
+Sources: [`mv10/apps/fwpatch/build_sapp_filelog.py`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/apps/fwpatch/build_sapp_filelog.py), `test_sapp_filelog.py`, `sapp_pio_log.py`. The r1 sources are preserved in `../filelog-r1/src/`.
 
 ## Provenance
 
-- `<workspace>` — the research workspace `Z:\proshivka` (not included in the repository).
+- `<workspace>` — the research workspace [`Z:\proshivka`](https://github.com/n510z/z50-open-gate/blob/main/collection/README.md) (not included in the repository).

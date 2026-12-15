@@ -2,7 +2,7 @@
 
 [English version](20-sapp-audit.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\mv10\docs\20-SAPP-AUDIT-RU.md, 2026-11-17.
+> Архивный документ. Первоисточник: [`Z:\proshivka\mv10\docs\20-SAPP-AUDIT-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/20-SAPP-AUDIT-RU.md), 2026-11-17.
 
 
 Актуальный комплект: `../apps/out/sapp/recovery-r1/README-RU.md`.

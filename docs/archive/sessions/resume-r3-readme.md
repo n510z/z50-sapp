@@ -50,4 +50,4 @@ If the screen appeared — **flash nothing**, report first.
 
 19 Unicorn tests: the order of steps (counter → GIC → four calls with the right arguments, stack 0x04008F00 and masked IRQ/FIQ → 0x854 → card power → jump), 0xa838/0x10020394/WN prologue are not called, marks 2…8, B…E with correct checksums, log "whenever possible" (with a card failure the start continues), a start from the new copy after the model zeroes the DDR, MMU/TTBR0/descriptors/second core, code 8. The bytes of 0x10020394 are pinned by a test. The bootloader and firmware functions are **simulated**.
 
-Sources: `mv10/apps/fwpatch/build_sapp_filelog.py` (`resume_asm`), `test_sapp_filelog.py`. The r2 sources — `../resume-r2/src/`.
+Sources: [`mv10/apps/fwpatch/build_sapp_filelog.py`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/apps/fwpatch/build_sapp_filelog.py) (`resume_asm`), `test_sapp_filelog.py`. The r2 sources — `../resume-r2/src/`.

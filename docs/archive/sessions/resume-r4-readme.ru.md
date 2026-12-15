@@ -42,4 +42,4 @@ DDR не трогается вообще: настройка бутлоадер�
 
 19 тестов Unicorn: порядок (счётчик → GIC → лог 8 → 0x854 → питание карты → копия → прыжок); никакие функции DDR/PLL прошивки и 0xa838 не вызываются; отметки 2…8 с верными суммами; MMU/TTBR0/дескрипторы, второе ядро; код 8 при порче копии; диагностика filelog-r3 закреплена по хешу. Функции бутлоадера **смоделированы**.
 
-Исходники: `mv10/apps/fwpatch/build_sapp_filelog.py` (`resume_asm`), `test_sapp_filelog.py`. Исходники r3 — `../resume-r3/src/`.
+Исходники: [`mv10/apps/fwpatch/build_sapp_filelog.py`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/apps/fwpatch/build_sapp_filelog.py) (`resume_asm`), `test_sapp_filelog.py`. Исходники r3 — `../resume-r3/src/`.

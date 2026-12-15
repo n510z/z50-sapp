@@ -21,6 +21,6 @@ The result notes of the camera runs (r1…r13) live next to the session logs: [z
 
 ## Provenance
 
-The original of every document is named in its archival note (research workspace `Z:\proshivka`, 2026).
+The original of every document is named in its archival note (research workspace [`Z:\proshivka`](https://github.com/n510z/z50-open-gate/blob/main/collection/README.md), 2026).
 
 <!-- index generated mechanically from the files of the folder; do not edit by hand -->

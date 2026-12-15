@@ -36,6 +36,6 @@ python read_z50_card.py E:\        # read the journals from a card after a run
 
 ## Provenance
 
-workspace: Z:\proshivka\линукс\sapp\build_sapp_linux.py, z50_service.py, read_z50_card.py,
-klog_v2.py, sapp1-layout.json; Z:\proshivka\линукс\usb_recovery_linux.go (research series of
+workspace: [`линукс/sapp/build_sapp_linux.py`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/sapp/build_sapp_linux.py), z50_service.py, read_z50_card.py,
+klog_v2.py, sapp1-layout.json; [`Z:\proshivka\линукс\usb_recovery_linux.go`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/usb_recovery_linux.go) (research series of
 November–December 2026, revisions r1…r48).

@@ -2,7 +2,7 @@
 
 [Русская версия](fw-signing-service.ru.md)
 
-> Archival document. Original: Z:\proshivka\mv10\docs\32-SAPP-FW-SIGNING-SERVICE-RU.md, 2026-11-20.
+> Archival document. Original: [`Z:\proshivka\mv10\docs\32-SAPP-FW-SIGNING-SERVICE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/32-SAPP-FW-SIGNING-SERVICE-RU.md), 2026-11-20.
 
 Date: 2026-11-20. Answers the question "SAPP: why could the camera not be reflashed right away, are
 there hidden button paths, which chip is in charge". Research: the summaries of docs 17–22 +
@@ -182,7 +182,7 @@ buttons itself.
 
 The paths in this section live inside the research workspace; they are not part of this repository.
 
-workspace: Z:\proshivka\emulator\firmware\extracted\Z_50_0260.decrypted (the container verified in §1).
+workspace: Z:\proshivka\emulator\firmware\extracted\Z_50_0260.decrypted (local only) (the container verified in §1).
 Local: docs 17/18/19/20/21/22; `evidence/camera/HWBOOT-4-2026-11-14.BIN`;
 `emulator/firmware/extracted/{Z_50_0260.decrypted, eg1630_026000.bi, ex1630_021000.bi}`;
 `sources/11ly322_z5-fw-research/{docs/{format,digest,flashing}.md, keys/z5_xor_tables.json}`;
@@ -194,7 +194,7 @@ https://www.cined.com/sigma-fp-fpsup-mods-add-og4k-open-gate-lossless-cinemadng-
 https://ssr.downloadcenter.nikonimglib.com/en_US/products/39/Z50II.html (for the Z50 look for the same domain);
 https://simeonpilgrim.com/blog/2021/08/07/getting-started-disassembling-nikon-firmware .
 
-The document numbers in the text are the source-tree numbering (folder `Z:\proshivka\mv10\docs\`;
+The document numbers in the text are the source-tree numbering (folder [`Z:\proshivka\mv10\docs\`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/docs);
 these files are not part of the repository collection):
 
 | In the text | Source file |

@@ -43,7 +43,7 @@
   батареи. Держите USB-сторож в комплекте Linux с первого дня.
 - Состояние UDC до инициализации — норма: под SAPP без стоковых клоков DWC3-шина-мастер (BMU,
   GEVNTADR, DEPCMDPAR, GDBGBMU) мёртв — это «нормальное пре-инициализационное состояние»,
-  доказано прогонами r35–r39 (`линукс/sapp/build_sapp_linux.py`, шапка).
+  доказано прогонами r35–r39 ([`линукс/sapp/build_sapp_linux.py`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/sapp/build_sapp_linux.py), шапка).
 
 ## Смежное: PTP/USB на стоковой прошивке
 
@@ -53,6 +53,6 @@ PTP **недоступен** — доступен только SAPP-путь с 
 
 ## Первоисточники
 
-workspace: Z:\proshivka\linux2\src\usb_recovery_linux.go (версия комплекта linux-r103-ui: опрос раз в 3 с, 2026-12-06; копия в репозитории обновлена 2026-12-07)
-workspace: Z:\proshivka\линукс\usb_recovery_linux.go (рабочая копия, использовавшаяся в сборках
+workspace: [`linux2/src/usb_recovery_linux.go`](https://github.com/n510z/z50-linux/blob/main/research-2026-12/linux2-r103/src/usb_recovery_linux.go) (версия комплекта linux-r103-ui: опрос раз в 3 с, 2026-12-06; копия в репозитории обновлена 2026-12-07)
+workspace: [`линукс/usb_recovery_linux.go`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/usb_recovery_linux.go) (рабочая копия, использовавшаяся в сборках
 Linux, серия исследований ноября–декабря 2026).

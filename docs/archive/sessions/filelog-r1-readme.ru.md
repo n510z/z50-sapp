@@ -56,10 +56,10 @@
 
 Тесты исполняют реальные инструкции SAPP и второй стадии в Unicorn; файловое чтение ROM и поведение SDHCI в них **моделируются**. Они не доказывают, что повторный старт SD/таймера или PIO сработают на камере. Полный QEMU здесь по-прежнему недоступен из-за отсутствующих DLL.
 
-Исходники: `mv10/apps/fwpatch/build_sapp_filelog.py`, `sapp_pio_log.py`, `test_sapp_filelog.py`, `read_sapp_filelog.py`. Результаты тестов — `tests.json`, хеши — `diagnostic/manifest.json`.
+Исходники: [`mv10/apps/fwpatch/build_sapp_filelog.py`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/apps/fwpatch/build_sapp_filelog.py), `sapp_pio_log.py`, `test_sapp_filelog.py`, `read_sapp_filelog.py`. Результаты тестов — `tests.json`, хеши — `diagnostic/manifest.json`.
 
 Определения стандартных регистров и команд сверены с первичными исходниками Linux: [sdhci.h](https://github.com/torvalds/linux/blob/master/drivers/mmc/host/sdhci.h), [mmc.h](https://github.com/torvalds/linux/blob/master/include/linux/mmc/mmc.h). Адрес контроллера и адреса функций взяты из собственного HWBOOT-4.
 
 ## Первоисточники
 
-- `<workspace>` — рабочее пространство исследований `Z:\proshivka` (в репозиторий не входит).
+- `<workspace>` — рабочее пространство исследований [`Z:\proshivka`](https://github.com/n510z/z50-open-gate/blob/main/collection/README.ru.md) (в репозиторий не входит).

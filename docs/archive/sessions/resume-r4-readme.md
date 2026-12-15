@@ -41,4 +41,4 @@ If the screen appeared — **flash nothing**, report first.
 
 19 Unicorn tests: the order (counter → GIC → log 8 → 0x854 → card power → copy → jump); no DDR/PLL functions of the firmware and no 0xa838 are called; marks 2…8 with correct checksums; MMU/TTBR0/descriptors, the second core; code 8 when the copy is corrupted; the filelog-r3 diagnostic build is pinned by hash. The bootloader functions are **simulated**.
 
-Sources: `mv10/apps/fwpatch/build_sapp_filelog.py` (`resume_asm`), `test_sapp_filelog.py`. The r3 sources — `../resume-r3/src/`.
+Sources: [`mv10/apps/fwpatch/build_sapp_filelog.py`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/apps/fwpatch/build_sapp_filelog.py) (`resume_asm`), `test_sapp_filelog.py`. The r3 sources — `../resume-r3/src/`.

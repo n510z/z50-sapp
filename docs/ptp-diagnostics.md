@@ -87,5 +87,5 @@ report, conclusions only from cross-checked regions.
 
 ## Provenance
 
-workspace: Z:\proshivka\zf-research\STAGE10-LIVE-USB-RU.md (the STAGE10 live-PTP reading
+workspace: [`zf-research/STAGE10-LIVE-USB-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/zf-research/STAGE10-LIVE-USB-RU.md) (the STAGE10 live-PTP reading
 discipline).

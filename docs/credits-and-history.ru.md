@@ -46,6 +46,6 @@
 
 ## Первоисточники
 
-workspace: Z:\proshivka\mv10\docs\ (док 17/19/20/22/32); workspace: Z:\proshivka\линукс\sapp\;
-workspace: Z:\proshivka\isledovania\2026-12-03-NIKON-SEARCH-ITOGI-RU.md (§1.3, §2);
+workspace: [`mv10/docs`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/docs) (док 17/19/20/22/32); workspace: [`линукс/sapp`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/sapp);
+workspace: [`isledovania/2026-12-03-NIKON-SEARCH-ITOGI-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-03-NIKON-SEARCH-ITOGI-RU.md) (§1.3, §2);
 workspace: Z:\proshivka\zf-research\STAGE10-LIVE-USB-RU.md.

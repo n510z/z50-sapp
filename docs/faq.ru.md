@@ -90,5 +90,5 @@ FEE2 (без фазы данных).
 
 ## Первоисточники
 
-workspace: Z:\proshivka\mv10\docs\19-BRICK-RECOVERY-RU.md (лестница диагностики «не включается»),
-Z:\proshivka\mv10\docs\ (док 17/18/20), серия resume-r1…r13 (ноябрь 2026).
+workspace: [`mv10/docs/19-BRICK-RECOVERY-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/19-BRICK-RECOVERY-RU.md) (лестница диагностики «не включается»),
+[`Z:\proshivka\mv10\docs\`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/docs) (док 17/18/20), серия resume-r1…r13 (ноябрь 2026).

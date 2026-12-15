@@ -47,4 +47,4 @@ Lit the whole time while the work is going on. **Went out** — the copy is veri
 
 The ROM and SD functions are simulated in the tests.
 
-Sources: `mv10/apps/fwpatch/build_sapp_filelog.py` (`resume_asm`, `a838_parts`, `checkpoint_soft`), `test_sapp_filelog.py`. The r7 sources — `src/`.
+Sources: [`mv10/apps/fwpatch/build_sapp_filelog.py`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/apps/fwpatch/build_sapp_filelog.py) (`resume_asm`, `a838_parts`, `checkpoint_soft`), `test_sapp_filelog.py`. The r7 sources — `src/`.

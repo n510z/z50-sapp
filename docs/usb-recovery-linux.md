@@ -54,6 +54,6 @@ PTP is **unavailable** — only the SAPP card path works.
 
 ## Provenance
 
-workspace: Z:\proshivka\linux2\src\usb_recovery_linux.go (the linux-r103-ui kit version: polled every 3 s, 2026-12-06; the repository copy updated 2026-12-07)
-workspace: Z:\proshivka\линукс\usb_recovery_linux.go (working copy used in the Linux builds,
+workspace: [`linux2/src/usb_recovery_linux.go`](https://github.com/n510z/z50-linux/blob/main/research-2026-12/linux2-r103/src/usb_recovery_linux.go) (the linux-r103-ui kit version: polled every 3 s, 2026-12-06; the repository copy updated 2026-12-07)
+workspace: [`линукс/usb_recovery_linux.go`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/usb_recovery_linux.go) (working copy used in the Linux builds,
 research series of November–December 2026).

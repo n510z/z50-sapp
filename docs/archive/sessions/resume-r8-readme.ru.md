@@ -48,4 +48,4 @@
 
 Функции ПЗУ и SD в тестах смоделированы.
 
-Исходники: `mv10/apps/fwpatch/build_sapp_filelog.py` (`resume_asm`, `a838_parts`, `checkpoint_soft`), `test_sapp_filelog.py`. Исходники r7 — `src/`.
+Исходники: [`mv10/apps/fwpatch/build_sapp_filelog.py`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/apps/fwpatch/build_sapp_filelog.py) (`resume_asm`, `a838_parts`, `checkpoint_soft`), `test_sapp_filelog.py`. Исходники r7 — `src/`.

@@ -109,5 +109,5 @@ suspend/resume и не считается.)
 
 ## Первоисточники
 
-workspace: Z:\proshivka\emulator\AGENTS.md (адаптация политики для эмуляторного дерева);
-Z:\proshivka\mv10\docs\ (инциденты, док 32); WonderLantern/z5-sapp-rescue (чек-лист NOR-писателя).
+workspace: [`emulator/AGENTS.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/AGENTS.md) (адаптация политики для эмуляторного дерева);
+[`Z:\proshivka\mv10\docs\`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/docs) (инциденты, док 32); WonderLantern/z5-sapp-rescue (чек-лист NOR-писателя).

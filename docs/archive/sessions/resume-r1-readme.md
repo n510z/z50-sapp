@@ -53,4 +53,4 @@ Starting: **Playback + Menu + OK while inserting the battery**.
 
 ROM functions, 0x10020394 and the controllers are **simulated**. Operation on the camera is not proven.
 
-Sources: `mv10/apps/fwpatch/build_sapp_filelog.py` (`resume_asm`), `test_sapp_filelog.py`. The previous sources are in `../filelog-r3/src/`.
+Sources: [`mv10/apps/fwpatch/build_sapp_filelog.py`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/apps/fwpatch/build_sapp_filelog.py) (`resume_asm`), `test_sapp_filelog.py`. The previous sources are in `../filelog-r3/src/`.

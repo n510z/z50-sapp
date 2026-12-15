@@ -54,4 +54,4 @@ powershell -NoProfile -File .\prepare-card.ps1 -CardRoot E:\
 
 ROM-функции, 0x10020394 и контроллеры **смоделированы**. Работа на камере не доказана.
 
-Исходники: `mv10/apps/fwpatch/build_sapp_filelog.py` (`resume_asm`), `test_sapp_filelog.py`. Предыдущие исходники — `../filelog-r3/src/`.
+Исходники: [`mv10/apps/fwpatch/build_sapp_filelog.py`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/apps/fwpatch/build_sapp_filelog.py) (`resume_asm`), `test_sapp_filelog.py`. Предыдущие исходники — `../filelog-r3/src/`.

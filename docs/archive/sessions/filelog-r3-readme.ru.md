@@ -60,8 +60,8 @@ powershell -NoProfile -File .\prepare-card.ps1 -CardRoot E:\
 
 13 тестов Unicorn (`tests.json`): реальные инструкции SAPP и второй стадии; ROM, контроллер и карта **смоделированы** (SDHC и SDSC), циклы диода укорочены. Проверены: порядок повторной инициализации, все коды отказов 1–3 и 5–7, SDSC-адресация со сбросом линий, запрет записи в сектор с чужими данными, отсутствие записи в NOR, размер SAPP.BIN < 512 байт.
 
-Исходники: `mv10/apps/fwpatch/build_sapp_filelog.py`, `sapp_pio_log.py`, `test_sapp_filelog.py`. Исходники r1/r2 — в `../filelog-r1/src/`, `../filelog-r2/src/`.
+Исходники: [`mv10/apps/fwpatch/build_sapp_filelog.py`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/apps/fwpatch/build_sapp_filelog.py), `sapp_pio_log.py`, `test_sapp_filelog.py`. Исходники r1/r2 — в `../filelog-r1/src/`, `../filelog-r2/src/`.
 
 ## Первоисточники
 
-- `<workspace>` — рабочее пространство исследований `Z:\proshivka` (в репозиторий не входит).
+- `<workspace>` — рабочее пространство исследований [`Z:\proshivka`](https://github.com/n510z/z50-open-gate/blob/main/collection/README.ru.md) (в репозиторий не входит).

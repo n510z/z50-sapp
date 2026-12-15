@@ -1,5 +1,27 @@
 # z50-sapp — SAPP BRICK RESCUE для Nikon Z50
 
+<!-- quick-start -->
+## Учебный пример на ПК · PC example
+
+| Русский | English |
+|---|---|
+| **Только ПК.** Запустите [пример](example.py) с Python 3.12 и Unicorn. Ожидайте `SAPPTEST.BIN 28 42` и SHA-256. Файл не перезаписывается. | **PC only.** Run the [example](example.py) with Python 3.12 and Unicorn. Expect `SAPPTEST.BIN 28 42` and a SHA-256 digest. The file will not be overwritten. |
+| **Не копируйте этот пример на SD.** В нём бесконечный цикл. Спасение Z5 не подтверждает такой же результат на Z50. Для Linux нужен [отдельный комплект](https://github.com/n510z/z50-linux/releases/tag/retro3-33b2). | **Keep this example off the SD card.** It loops forever. The Z5 recovery result has not been confirmed on the Z50. Linux needs a [separate kit](https://github.com/n510z/z50-linux/releases/tag/retro3-33b2). |
+
+**PowerShell · из корня проекта / from the repository root**
+
+```powershell
+py -3.12 -m pip install keystone-engine==0.9.2 unicorn==2.1.4
+py -3.12 example.py
+```
+
+**RU** · [Что такое SAPP](docs/what-is-sapp.ru.md) · [Восстановление](docs/rescue-guide.ru.md) · [Ограничения](docs/forbidden-operations.ru.md)
+
+**EN** · [About SAPP](docs/what-is-sapp.md) · [Recovery](docs/rescue-guide.md) · [Restrictions](docs/forbidden-operations.md)
+
+[Опыты по теме / Related tests (reports in Russian)](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-linux-plan/README.ru.md) · [Все 12 серий / All 12 series](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/README.ru.md)
+<!-- /quick-start -->
+
 [English version](README.md)
 
 > **[Поддержать проект](https://donatr.ee/zondst/)** · Разработка заняла почти два месяца. Ваша поддержка поможет продолжить исследования Nikon Z50, тестировать новые функции на камере и выпускать обновления.
@@ -159,5 +181,5 @@ summershrimp (NikonUnlock). Полный список: [docs/credits-and-history
 
 ## Первоисточники
 
-workspace: Z:\proshivka\линукс\sapp\ (скрипты tools/, серия resume-r1…r13 и Linux r48,
+workspace: [`линукс/sapp`](https://github.com/n510z/z50-open-gate/tree/main/collection/workspace-archive/linux-r1-r102/sapp) (скрипты tools/, серия resume-r1…r13 и Linux r48,
 ноябрь–декабрь 2026); Z:\proshivka\линукс\usb_recovery_linux.go.

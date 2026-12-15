@@ -2,7 +2,7 @@
 
 [Русская версия](18-exmcu-power.ru.md)
 
-> Archival document. Original: Z:\proshivka\mv10\docs\18-EXMCU-POWER-RU.md, 2026-11-17.
+> Archival document. Original: [`Z:\proshivka\mv10\docs\18-EXMCU-POWER-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/18-EXMCU-POWER-RU.md), 2026-11-17.
 
 Date: 2026-11-17. Classes: **[STATIC]** statics (addresses are the evidence), **[UNI]** Unicorn execution.
 Object: `<workspace>\emulator\firmware\extracted\ex1630_021000.bi` (524290 B = 512 KB of flash +
@@ -122,4 +122,4 @@ directly from a clean idle.
 
 ## Provenance
 
-- `<workspace>` — the research working space `Z:\proshivka` (not included in the repository).
+- `<workspace>` — the research working space [`Z:\proshivka`](https://github.com/n510z/z50-open-gate/blob/main/collection/README.md) (not included in the repository).

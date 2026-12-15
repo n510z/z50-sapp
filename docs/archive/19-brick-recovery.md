@@ -2,7 +2,7 @@
 
 [Русская версия](19-brick-recovery.ru.md)
 
-> Archival document. Original: Z:\proshivka\mv10\docs\19-BRICK-RECOVERY-RU.md, 2026-11-17.
+> Archival document. Original: [`Z:\proshivka\mv10\docs\19-BRICK-RECOVERY-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/19-BRICK-RECOVERY-RU.md), 2026-11-17.
 
 > Correction of 17.11 after checking the binaries: the statements below about the "complete" SAPPSTP6 and the impossibility of the button entry are outdated. In STP6 a wrong branch, a wrong patch address, and an uninitialized TTBR0 of the second core were found. See [audit 20](20-sapp-audit.md). These defects are verified against the code; the exact cause of the last hardware stop is not yet measured.
 
@@ -224,4 +224,4 @@ menu to repair the NOR.
 
 ## Provenance
 
-- `<workspace>` — the research working space `Z:\proshivka` (not included in the repository).
+- `<workspace>` — the research working space [`Z:\proshivka`](https://github.com/n510z/z50-open-gate/blob/main/collection/README.md) (not included in the repository).

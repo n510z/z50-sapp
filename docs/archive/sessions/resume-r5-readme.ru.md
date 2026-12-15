@@ -42,4 +42,4 @@
 
 20 тестов Unicorn: отметки 2…6, 0x20…0x3F, 0x40, 7, 8; при «мёртвых» точках 17 и 30 — верные маски и первый плохой адрес, запуск продолжается; остальное как в r4. Диагностика filelog-r3 закреплена по хешу.
 
-Исходники: `mv10/apps/fwpatch/build_sapp_filelog.py` (`ddr_scan`, `resume_asm`), `test_sapp_filelog.py`, `read_sapp_filelog.py`. Исходники r4 — `../resume-r4/src/`.
+Исходники: [`mv10/apps/fwpatch/build_sapp_filelog.py`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/apps/fwpatch/build_sapp_filelog.py) (`ddr_scan`, `resume_asm`), `test_sapp_filelog.py`, `read_sapp_filelog.py`. Исходники r4 — `../resume-r4/src/`.

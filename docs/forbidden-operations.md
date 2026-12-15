@@ -111,6 +111,6 @@ are reported as they are; "the native reader returned the expected bytes", "QEMU
 
 ## Provenance
 
-workspace: Z:\proshivka\emulator\AGENTS.md (the emulator-tree adaptation of the policy);
-Z:\proshivka\mv10\docs\ (incidents, doc 32); WonderLantern/z5-sapp-rescue (the NOR-writer
+workspace: [`emulator/AGENTS.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/AGENTS.md) (the emulator-tree adaptation of the policy);
+[`Z:\proshivka\mv10\docs\`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/docs) (incidents, doc 32); WonderLantern/z5-sapp-rescue (the NOR-writer
 checklist).

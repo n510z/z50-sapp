@@ -2,7 +2,7 @@
 
 [English version](17-sapp-bootloader.md)
 
-> Архивный документ. Первоисточник: Z:\proshivka\mv10\docs\17-SAPP-BOOTLOADER-RU.md, 2026-11-17.
+> Архивный документ. Первоисточник: [`Z:\proshivka\mv10\docs\17-SAPP-BOOTLOADER-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/17-SAPP-BOOTLOADER-RU.md), 2026-11-17.
 
 
 > Обновление 17.11: кнопочный вход Playback + Menu + OK подтверждён пользователем. Старые статусы ниже исторические. Дефекты конкретных сборок и актуальный экспериментальный стенд: [аудит 20](20-sapp-audit.ru.md). Старый QEMU-отчёт не подтверждает текущий SAPPFIX.

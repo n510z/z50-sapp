@@ -114,7 +114,7 @@ SAPP не может испортить камеру; опасен только 
 - 21–29.11.2026: Linux r1…r48 грузится через SAPP-загрузчик (`tools/build_sapp_linux.py` из этого
   репозитория),
   журнал ранних меток ядра KERNLOG.BIN пишется с первой инструкции распаковщика
-  (`линукс/sapp/z50_service.py`, читалка `линукс/sapp/read_z50_card.py`).
+  ([`линукс/sapp/z50_service.py`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/sapp/z50_service.py), читалка [`линукс/sapp/read_z50_card.py`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/linux-r1-r102/sapp/read_z50_card.py)).
 
 ## Похожие механизмы у других производителей (для контекста)
 
@@ -132,5 +132,5 @@ WonderLantern/z30-sapp (код отозван авторами, методоло
 
 ## Первоисточники
 
-workspace: Z:\proshivka\mv10\docs\17-SAPP-BOOTLOADER-RU.md, [32-SAPP-FW-SIGNING-SERVICE-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/32-SAPP-FW-SIGNING-SERVICE-RU.md)
+workspace: [`mv10/docs/17-SAPP-BOOTLOADER-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/17-SAPP-BOOTLOADER-RU.md), [32-SAPP-FW-SIGNING-SERVICE-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/32-SAPP-FW-SIGNING-SERVICE-RU.md)
 (разбор бутлоадера и подписи), [20-SAPP-AUDIT-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/20-SAPP-AUDIT-RU.md) (аудит сборок, хронология resume-r1…r13).

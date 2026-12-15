@@ -58,8 +58,8 @@ powershell -NoProfile -File .\prepare-card.ps1 -CardRoot E:\
 
 11 тестов Unicorn (`tests.json`): реальные инструкции SAPP и второй стадии; ROM-функции и SDHCI **смоделированы**, циклы диода укорочены (отличаются только эти константы). Проверено: порядок повторной инициализации совпадает с бутлоадером, коды диода для успеха и каждого отказа, запись не выполняется при чужой метке/команде, файл ≤ 511 байт. Сам факт, что карта поднимется после деинициализации, доказывает только камера.
 
-Исходники: `mv10/apps/fwpatch/build_sapp_filelog.py`, `test_sapp_filelog.py`, `sapp_pio_log.py`. Исходники r1 сохранены в `../filelog-r1/src/`.
+Исходники: [`mv10/apps/fwpatch/build_sapp_filelog.py`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/apps/fwpatch/build_sapp_filelog.py), `test_sapp_filelog.py`, `sapp_pio_log.py`. Исходники r1 сохранены в `../filelog-r1/src/`.
 
 ## Первоисточники
 
-- `<workspace>` — рабочее пространство исследований `Z:\proshivka` (в репозиторий не входит).
+- `<workspace>` — рабочее пространство исследований [`Z:\proshivka`](https://github.com/n510z/z50-open-gate/blob/main/collection/README.ru.md) (в репозиторий не входит).

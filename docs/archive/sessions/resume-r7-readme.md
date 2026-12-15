@@ -35,4 +35,4 @@ If the screen appeared — **flash nothing**, report first.
 
 20 Unicorn tests: the instruction cache is already enabled at 0xa838; phases 1 → 2 → 3 → 4; the second core's mailbox (monitor address | 1, 0xBABEBABE); the second core blinks in phases 1 and 2 and enters the firmware (MMU, TTBR0 = 0xCC430000) in phase 4; the rest as in r6. The filelog-r3 diagnostic build is pinned by hash. The second core's operation on the camera had not been verified before.
 
-Sources: `mv10/apps/fwpatch/build_sapp_filelog.py` (`resume_asm`, `led_monitor`), `test_sapp_filelog.py`. The r6 sources — `../resume-r6/src/`.
+Sources: [`mv10/apps/fwpatch/build_sapp_filelog.py`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/apps/fwpatch/build_sapp_filelog.py) (`resume_asm`, `led_monitor`), `test_sapp_filelog.py`. The r6 sources — `../resume-r6/src/`.

@@ -55,10 +55,10 @@ This is an experimental SD writing driver: the hardware correspondence still req
 
 The tests execute real SAPP and second-stage instructions in Unicorn; ROM file reading and SDHCI behavior in them are **simulated**. They do not prove that the SD/timer restart or PIO will work on the camera. Full QEMU is still unavailable here due to missing DLLs.
 
-Sources: `mv10/apps/fwpatch/build_sapp_filelog.py`, `sapp_pio_log.py`, `test_sapp_filelog.py`, `read_sapp_filelog.py`. Test results — `tests.json`, hashes — `diagnostic/manifest.json`.
+Sources: [`mv10/apps/fwpatch/build_sapp_filelog.py`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/apps/fwpatch/build_sapp_filelog.py), `sapp_pio_log.py`, `test_sapp_filelog.py`, `read_sapp_filelog.py`. Test results — `tests.json`, hashes — `diagnostic/manifest.json`.
 
 The definitions of standard registers and commands were verified against the primary Linux sources: [sdhci.h](https://github.com/torvalds/linux/blob/master/drivers/mmc/host/sdhci.h), [mmc.h](https://github.com/torvalds/linux/blob/master/include/linux/mmc/mmc.h). The controller address and the function addresses are taken from our own HWBOOT-4.
 
 ## Provenance
 
-- `<workspace>` — the research workspace `Z:\proshivka` (not included in the repository).
+- `<workspace>` — the research workspace [`Z:\proshivka`](https://github.com/n510z/z50-open-gate/blob/main/collection/README.md) (not included in the repository).

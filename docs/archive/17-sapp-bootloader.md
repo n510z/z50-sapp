@@ -2,7 +2,7 @@
 
 [Русская версия](17-sapp-bootloader.ru.md)
 
-> Archival document. Original: Z:\proshivka\mv10\docs\17-SAPP-BOOTLOADER-RU.md, 2026-11-17.
+> Archival document. Original: [`Z:\proshivka\mv10\docs\17-SAPP-BOOTLOADER-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/17-SAPP-BOOTLOADER-RU.md), 2026-11-17.
 
 > Update 17.11: the button entry Playback + Menu + OK has been confirmed by the user. The old statuses below are historical. Defects of specific builds and the current experimental test stand: [audit 20](20-sapp-audit.md). The old QEMU report does not confirm the current SAPPFIX.
 
