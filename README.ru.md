@@ -100,13 +100,13 @@ SAPPTEST.BIN 28 42 8942bda7bf891a4f5a436990023da615013dc735cd56f07e679999a785793
 | [docs/fw-signing-service.ru.md](docs/fw-signing-service.ru.md) | Подпись контейнера прошивки Z50 вскрыта: полный формат контейнера (XOR/CRC16, SHA1-подпись с ключом из бута), строки DSC BootLoader, два кнопочных гейта, EX MCU (STM32F407-класс) и риски его обновления, таблица всех способов прошивки |
 | [docs/rescue-guide.ru.md](docs/rescue-guide.ru.md) | Пошаговая инструкция спасения: что подготовить на SD-карте, порядок кнопок и батареи, коды светодиода, чтение BOOTLOG.BIN/KERNLOG.BIN |
 | [docs/forbidden-operations.ru.md](docs/forbidden-operations.ru.md) | **Что НЕ делать**: список запрещённых операций (политика ArcaneLantern, адаптирована), операции, которые уже убивали/вешали камеры, чек-лист NOR-писателя |
-| [docs/usb-recovery-linux.ru.md](docs/usb-recovery-linux.ru.md) | Восстановление по USB из Linux: автоматический реаниматор DWC3-гаджета (`usb_recovery_linux.go`), консоль CDC ACM с peek/poke |
+| [docs/usb-recovery-linux.ru.md](docs/usb-recovery-linux.ru.md) | Восстановление по USB из Linux: автоматический реаниматор DWC3-гаджета ([`usb_recovery_linux.go`](usb_recovery_linux.go)), консоль CDC ACM с peek/poke |
 | [docs/ptp-diagnostics.ru.md](docs/ptp-diagnostics.ru.md) | Диагностика по PTP на живой камере: сервисный канал 0x94FD/94FE/94FF, read-only FEE0/FEE1/FEE2, вендор-опкод 0x90D0 (papepopa/d7200fw) как кандидат |
 | [docs/faq.ru.md](docs/faq.ru.md) | FAQ и поиск неисправностей: камера вообще не включается (лестница диагностики), SAPP молчит, ошибки загрузчика, частые вопросы |
 | [docs/credits-and-history.ru.md](docs/credits-and-history.ru.md) | Источники и история: WonderLantern/z5-sapp-rescue (метод), ArcaneLantern (политика безопасности), серия resume-r1…r13 и Linux r48 на нашей камере |
 | [docs/archive/](docs/archive/README.ru.md) | архив исходных отчётов исследований: дословные русские оригиналы и полные английские переводы (адреса, журналы экспериментов, пробы) |
 | [usb_recovery_linux.go](usb_recovery_linux.go) | Linux-драйвер восстановления USB (DWC3-сторож); каноническая копия живёт в этом репозитории, z50-linux ссылается сюда |
-| [tools/](tools) | Сборочный комплект SAPP и читалки журналов (`tools/sapp1-layout.json` и скрипты; зависимости — [tools/README.ru.md](tools/README.ru.md)) |
+| [tools/](tools) | Сборочный комплект SAPP и читалки журналов ([`tools/sapp1-layout.json`](tools/sapp1-layout.json) и скрипты; зависимости — [tools/README.ru.md](tools/README.ru.md)) |
 
 ## Статус и легенда
 
@@ -127,7 +127,7 @@ Playback + MENU + OK подтверждена на исправной камер
 ## Родственные репозитории
 
 - [z50-open-gate](https://github.com/n510z/z50-open-gate/blob/main/README.ru.md) — Open Gate 3840×2560 и видео-LUT для Z50
-- [z50-linux](https://github.com/n510z/z50-linux/blob/main/README.ru.md) — Linux на камере; собирает образ с `usb_recovery_linux.go` из этого репозитория
+- [z50-linux](https://github.com/n510z/z50-linux/blob/main/README.ru.md) — Linux на камере; собирает образ с [`usb_recovery_linux.go`](usb_recovery_linux.go) из этого репозитория
 - [z50-qemu-emulator](https://github.com/n510z/z50-qemu-emulator/blob/main/README.ru.md) — прогон сборок в эмуляторе **перед** касанием камеры (обязательный шаг)
 - [z50-firmware-re](https://github.com/n510z/z50-firmware-re/blob/main/README.ru.md) — формат контейнера EXPEED 6, XOR-маски, приём неподписанных модулей (11ly322/nextz5-fw)
 - [z50-ghidra](https://github.com/n510z/z50-firmware-re/blob/main/z50-ghidra/README.ru.md) — Ghidra-проекты, зависимости и методика поиска

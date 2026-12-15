@@ -132,5 +132,5 @@ WonderLantern/z30-sapp (код отозван авторами, методоло
 
 ## Первоисточники
 
-workspace: Z:\proshivka\mv10\docs\17-SAPP-BOOTLOADER-RU.md, 32-SAPP-FW-SIGNING-SERVICE-RU.md
-(разбор бутлоадера и подписи), 20-SAPP-AUDIT-RU.md (аудит сборок, хронология resume-r1…r13).
+workspace: Z:\proshivka\mv10\docs\17-SAPP-BOOTLOADER-RU.md, [32-SAPP-FW-SIGNING-SERVICE-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/32-SAPP-FW-SIGNING-SERVICE-RU.md)
+(разбор бутлоадера и подписи), [20-SAPP-AUDIT-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/20-SAPP-AUDIT-RU.md) (аудит сборок, хронология resume-r1…r13).

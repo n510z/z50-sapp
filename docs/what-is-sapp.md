@@ -133,6 +133,6 @@ class) by WonderLantern/z30-sapp (the authors withdrew the code; the methodology
 
 ## Provenance
 
-workspace: Z:\proshivka\mv10\docs\17-SAPP-BOOTLOADER-RU.md, 32-SAPP-FW-SIGNING-SERVICE-RU.md
-(bootloader and signature analysis), 20-SAPP-AUDIT-RU.md (the builds audit, the resume-r1…r13
+workspace: Z:\proshivka\mv10\docs\17-SAPP-BOOTLOADER-RU.md, [32-SAPP-FW-SIGNING-SERVICE-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/32-SAPP-FW-SIGNING-SERVICE-RU.md)
+(bootloader and signature analysis), [20-SAPP-AUDIT-RU.md](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/20-SAPP-AUDIT-RU.md) (the builds audit, the resume-r1…r13
 timeline).

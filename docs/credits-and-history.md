@@ -27,7 +27,7 @@ the stock menu, but **does not lift** any item of
 | 17 Nov 2026 | DSC BootLoader reverse engineering: the `SAPP*.BIN` format, addresses, gates (doc 17); Playback+MENU+OK confirmed on a healthy camera |
 | 17 Nov 2026 | the WN incident ("S155-LOG"): the camera showed "one flash, silence" → analysis showed the EX MCU power-on precondition failed (battery/PMIC), NOT MAIN corruption; SAPP is unreachable in that state (doc 19) |
 | 17–18 Nov 2026 | the recovery-r1 → filelog-r1..r3 → **resume-r1…r13** series: debugging via BOOTLOG marks; **resume-r12 — the camera booted** (screen, menu, USB, V2.60); the defect analysis of older builds is the audit (doc 20) |
-| 21–29 Nov 2026 | Linux r1…r48 through the SAPP loader (`build_sapp_linux.py`): SMP on both cores, USB CDC ACM peek/poke console, the kernel early-mark journal (`z50_service.py`, `read_z50_card.py`) |
+| 21–29 Nov 2026 | Linux r1…r48 through the SAPP loader ([`build_sapp_linux.py`](../tools/build_sapp_linux.py)): SMP on both cores, USB CDC ACM peek/poke console, the kernel early-mark journal ([`z50_service.py`](../tools/z50_service.py), [`read_z50_card.py`](../tools/read_z50_card.py)) |
 | 02–04 Dec 2026 | z5-sapp-rescue published; the "buttons BEFORE battery" rule and the ArcaneLantern policy adopted; this repository created |
 
 ## Open questions and gaps (honest)

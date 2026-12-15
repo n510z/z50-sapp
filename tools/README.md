@@ -8,11 +8,11 @@ snapshots of the working versions; this repository is the canonical place for th
 
 | File | Purpose | Dependencies |
 |---|---|---|
-| `build_sapp_linux.py` | builds the SAPP kit (SAPP.BIN + LNXSTG.BIN + journals) and the second stage; the r1…r48 revision history is in the header | Python modules are in [fwpatch](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/apps/fwpatch). Add that directory to `PYTHONPATH` and install `keystone-engine`. |
-| `z50_service.py` | the kernel early-mark service (0xA0002000) + the KERNLOG record decoder; the 0x0F…0xE3 mark table | Python modules are in [fwpatch](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/apps/fwpatch). Add that directory to `PYTHONPATH` and install `keystone-engine`. |
-| `read_z50_card.py` | card journal reader: `python read_z50_card.py E:\` prints the BOOTLOG/KERNLOG report and writes `Z50REPORT.TXT` and `KERNLOG.TXT` | Python standard library + `klog_v2` + `z50_service` (from this folder) |
-| `klog_v2.py` | KERNLOG.BIN v2 decoder (header sector, console ring, trailer) | Python standard library |
-| `sapp1-layout.json` | kit memory layout: zImage 0xa2000000, kernel 0xa0008000, dtb 0xa8000000, initramfs 0xa8100000; LCD reserve 0xdfc00000+4 MiB | — |
+| [`build_sapp_linux.py`](build_sapp_linux.py) | builds the SAPP kit (SAPP.BIN + LNXSTG.BIN + journals) and the second stage; the r1…r48 revision history is in the header | Python modules are in [fwpatch](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/apps/fwpatch). Add that directory to `PYTHONPATH` and install `keystone-engine`. |
+| [`z50_service.py`](z50_service.py) | the kernel early-mark service (0xA0002000) + the KERNLOG record decoder; the 0x0F…0xE3 mark table | Python modules are in [fwpatch](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/apps/fwpatch). Add that directory to `PYTHONPATH` and install `keystone-engine`. |
+| [`read_z50_card.py`](read_z50_card.py) | card journal reader: `python read_z50_card.py E:\` prints the BOOTLOG/KERNLOG report and writes `Z50REPORT.TXT` and `KERNLOG.TXT` | Python standard library + `klog_v2` + `z50_service` (from this folder) |
+| [`klog_v2.py`](klog_v2.py) | KERNLOG.BIN v2 decoder (header sector, console ring, trailer) | Python standard library |
+| [`sapp1-layout.json`](sapp1-layout.json) | kit memory layout: zImage 0xa2000000, kernel 0xa0008000, dtb 0xa8000000, initramfs 0xa8100000; LCD reserve 0xdfc00000+4 MiB | — |
 
 Related file in this repository (outside `tools/`):
 [`../usb_recovery_linux.go`](../usb_recovery_linux.go) — DWC3 gadget watchdog (soft reconnect on

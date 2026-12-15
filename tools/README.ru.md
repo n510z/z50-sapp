@@ -8,11 +8,11 @@ LNXSTG.BIN + загрузочные журналы) и читают журнал
 
 | Файл | Назначение | Зависимости |
 |---|---|---|
-| `build_sapp_linux.py` | сборщик комплекта SAPP (SAPP.BIN + LNXSTG.BIN + журналы) и второй ступени; история ревизий r1…r48 в шапке | Модули Python есть в [fwpatch](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/apps/fwpatch). Для импорта нужен `PYTHONPATH` с этой папкой и пакет `keystone-engine`. |
-| `z50_service.py` | служба ранних меток ядра (0xA0002000) + декодер записи KERNLOG; таблица меток 0x0F…0xE3 | Модули Python есть в [fwpatch](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/apps/fwpatch). Для импорта нужен `PYTHONPATH` с этой папкой и пакет `keystone-engine`. |
-| `read_z50_card.py` | читалка журналов с карты: `python read_z50_card.py E:\` — печатает отчёт BOOTLOG/KERNLOG, пишет `Z50REPORT.TXT` и `KERNLOG.TXT` | стандартная библиотека Python + `klog_v2` + `z50_service` (из этой же папки) |
-| `klog_v2.py` | декодер KERNLOG.BIN v2 (сектор-заголовок, кольцо консоли, трейлер) | стандартная библиотека Python |
-| `sapp1-layout.json` | раскладка памяти комплекта: zImage 0xa2000000, kernel 0xa0008000, dtb 0xa8000000, initramfs 0xa8100000; резерв LCD 0xdfc00000+4 МиБ | — |
+| [`build_sapp_linux.py`](build_sapp_linux.py) | сборщик комплекта SAPP (SAPP.BIN + LNXSTG.BIN + журналы) и второй ступени; история ревизий r1…r48 в шапке | Модули Python есть в [fwpatch](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/apps/fwpatch). Для импорта нужен `PYTHONPATH` с этой папкой и пакет `keystone-engine`. |
+| [`z50_service.py`](z50_service.py) | служба ранних меток ядра (0xA0002000) + декодер записи KERNLOG; таблица меток 0x0F…0xE3 | Модули Python есть в [fwpatch](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/apps/fwpatch). Для импорта нужен `PYTHONPATH` с этой папкой и пакет `keystone-engine`. |
+| [`read_z50_card.py`](read_z50_card.py) | читалка журналов с карты: `python read_z50_card.py E:\` — печатает отчёт BOOTLOG/KERNLOG, пишет `Z50REPORT.TXT` и `KERNLOG.TXT` | стандартная библиотека Python + `klog_v2` + `z50_service` (из этой же папки) |
+| [`klog_v2.py`](klog_v2.py) | декодер KERNLOG.BIN v2 (сектор-заголовок, кольцо консоли, трейлер) | стандартная библиотека Python |
+| [`sapp1-layout.json`](sapp1-layout.json) | раскладка памяти комплекта: zImage 0xa2000000, kernel 0xa0008000, dtb 0xa8000000, initramfs 0xa8100000; резерв LCD 0xdfc00000+4 МиБ | — |
 
 Родственный файл этого репозитория (вне `tools/`):
 [`../usb_recovery_linux.go`](../usb_recovery_linux.go) — сторож USB-гаджета DWC3 (мягкий

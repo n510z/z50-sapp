@@ -199,11 +199,11 @@ these files are not part of the repository collection):
 
 | In the text | Source file |
 |---|---|
-| doc 08 | `08-HWPROBE-AND-LINUX-RU.md` |
-| doc 17 | `17-SAPP-BOOTLOADER-RU.md` |
-| doc 18 | `18-EXMCU-POWER-RU.md` |
-| doc 19 | `19-BRICK-RECOVERY-RU.md` |
-| doc 20 | `20-SAPP-AUDIT-RU.md` |
-| doc 21 | `21-EMULATOR-BOOT-CHAIN-RU.md` |
-| doc 22 | `22-LINUX-SAPP-FINDINGS-2026-11-20-RU.md` |
-| doc 32 | `32-SAPP-FW-SIGNING-SERVICE-RU.md` — this document |
+| doc 08 | [`08-HWPROBE-AND-LINUX-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/08-HWPROBE-AND-LINUX-RU.md) |
+| doc 17 | [`17-SAPP-BOOTLOADER-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/17-SAPP-BOOTLOADER-RU.md) |
+| doc 18 | [`18-EXMCU-POWER-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/18-EXMCU-POWER-RU.md) |
+| doc 19 | [`19-BRICK-RECOVERY-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/19-BRICK-RECOVERY-RU.md) |
+| doc 20 | [`20-SAPP-AUDIT-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/20-SAPP-AUDIT-RU.md) |
+| doc 21 | [`21-EMULATOR-BOOT-CHAIN-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/21-EMULATOR-BOOT-CHAIN-RU.md) |
+| doc 22 | [`22-LINUX-SAPP-FINDINGS-2026-11-20-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/22-LINUX-SAPP-FINDINGS-2026-11-20-RU.md) |
+| doc 32 | [`32-SAPP-FW-SIGNING-SERVICE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/32-SAPP-FW-SIGNING-SERVICE-RU.md) — this document |

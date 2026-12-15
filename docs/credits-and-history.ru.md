@@ -26,7 +26,7 @@
 | 17.11.2026 | реверс DSC BootLoader: формат `SAPP*.BIN`, адреса, гейты (док 17); кнопки Playback+MENU+OK подтверждены на исправной камере |
 | 17.11.2026 | инцидент WN («S155-LOG»): камера «одна вспышка, тишина» → разбор показал провал предусловия питания EX MCU (батарея/PMIC), НЕ corruption MAIN; SAPP в этом состоянии недостижим (док 19) |
 | 17–18.11.2026 | серия recovery-r1 → filelog-r1..r3 → **resume-r1…r13**: отладка по BOOTLOG-меткам; **resume-r12 — камера включилась** (экран, меню, USB, V2.60); разбор дефектов старых сборок — аудит (док 20) |
-| 21–29.11.2026 | Linux r1…r48 через SAPP-загрузчик (`build_sapp_linux.py`): SMP на обоих ядрах, USB CDC ACM консоль peek/poke, журнал ранних меток ядра (`z50_service.py`, `read_z50_card.py`) |
+| 21–29.11.2026 | Linux r1…r48 через SAPP-загрузчик ([`build_sapp_linux.py`](../tools/build_sapp_linux.py)): SMP на обоих ядрах, USB CDC ACM консоль peek/poke, журнал ранних меток ядра ([`z50_service.py`](../tools/z50_service.py), [`read_z50_card.py`](../tools/read_z50_card.py)) |
 | 02–04.12.2026 | публикация z5-sapp-rescue; принят регламент «кнопки ДО батареи» и политика ArcaneLantern; создан этот репозиторий |
 
 ## Открытые вопросы и пробелы (честно)

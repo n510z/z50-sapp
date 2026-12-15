@@ -100,13 +100,13 @@ Verified on a PC [UNI]. The output contains 12 bytes of ARM code and a [16-byte 
 | [docs/fw-signing-service.md](docs/fw-signing-service.md) | The signature of the Z50 firmware container is defeated: the full container format (XOR/CRC16, the SHA-1 signature with a key from the boot ROM), the DSC BootLoader strings, the two button gates, the EX MCU (STM32F407-class) and the risks of updating it, the table of all flashing methods |
 | [docs/rescue-guide.md](docs/rescue-guide.md) | Step-by-step rescue: what to put on the SD card, the button/battery order, LED codes, reading BOOTLOG.BIN / KERNLOG.BIN |
 | [docs/forbidden-operations.md](docs/forbidden-operations.md) | **What NOT to do**: the forbidden-operations list (ArcaneLantern policy, adapted), operations that already killed or hung cameras, the NOR-writer checklist |
-| [docs/usb-recovery-linux.md](docs/usb-recovery-linux.md) | USB recovery from Linux: the automatic DWC3 gadget reviver (`usb_recovery_linux.go`), the CDC ACM console with peek/poke |
+| [docs/usb-recovery-linux.md](docs/usb-recovery-linux.md) | USB recovery from Linux: the automatic DWC3 gadget reviver ([`usb_recovery_linux.go`](usb_recovery_linux.go)), the CDC ACM console with peek/poke |
 | [docs/ptp-diagnostics.md](docs/ptp-diagnostics.md) | PTP diagnostics on a live camera: the 0x94FD/94FE/94FF service channel, read-only FEE0/FEE1/FEE2, vendor opcode 0x90D0 (papepopa/d7200fw) as a candidate |
 | [docs/faq.md](docs/faq.md) | FAQ and troubleshooting: camera does not power on at all (diagnosis ladder), SAPP silent, loader errors, common questions |
 | [docs/credits-and-history.md](docs/credits-and-history.md) | Sources and history: WonderLantern/z5-sapp-rescue (method), ArcaneLantern (safety policy), the resume-r1…r13 series and Linux r48 on our camera |
 | [docs/archive/](docs/archive/README.md) | archive of the original research reports: verbatim Russian originals and full English translations (addresses, experiment logs, probes) |
 | [usb_recovery_linux.go](usb_recovery_linux.go) | The Linux-side USB recovery driver (DWC3 watchdog); the canonical copy lives in this repository, z50-linux links here |
-| [tools/](tools) | The SAPP kit builder and journal readers (`tools/sapp1-layout.json` and the scripts; dependencies — [tools/README.md](tools/README.md)) |
+| [tools/](tools) | The SAPP kit builder and journal readers ([`tools/sapp1-layout.json`](tools/sapp1-layout.json) and the scripts; dependencies — [tools/README.md](tools/README.md)) |
 
 ## Status and legend
 
@@ -129,7 +129,7 @@ captured.
 ## Related repositories
 
 - [z50-open-gate](https://github.com/n510z/z50-open-gate/blob/main/README.md) — Open Gate 3840×2560 and video LUTs for the Z50
-- [z50-linux](https://github.com/n510z/z50-linux/blob/main/README.md) — Linux on the camera; builds its image with `usb_recovery_linux.go` from this repository
+- [z50-linux](https://github.com/n510z/z50-linux/blob/main/README.md) — Linux on the camera; builds its image with [`usb_recovery_linux.go`](usb_recovery_linux.go) from this repository
 - [z50-qemu-emulator](https://github.com/n510z/z50-qemu-emulator/blob/main/README.md) — run builds in the emulator **before** touching the camera (mandatory step)
 - [z50-firmware-re](https://github.com/n510z/z50-firmware-re/blob/main/README.md) — EXPEED 6 container format, XOR masks, unsigned module acceptance (11ly322/nextz5-fw)
 - [z50-ghidra](https://github.com/n510z/z50-firmware-re/blob/main/z50-ghidra/README.md) — Ghidra projects, dependencies and search methodology

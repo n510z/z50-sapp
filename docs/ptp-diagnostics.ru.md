@@ -72,7 +72,7 @@ SAPP-путь ([rescue-guide.ru.md](rescue-guide.ru.md)).
   (проверено на Z30, EXPEED 6, PID 0x0452).
 - Наши инструменты шага 1 (каноническое место — дерево эмулятора `tools/z50_usb/`):
   `z50_ptp.py` (WPD-транспорт), `z50_probe.py` (DeviceInfo/события/liveview/сервис-лист),
-  `INSTRUCTION-RU.md` — на ПК проверены (перечисление устройств, парсер DeviceInfo), до камеры
+  [`INSTRUCTION-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/tools/z50_usb/INSTRUCTION-RU.md) — на ПК проверены (перечисление устройств, парсер DeviceInfo), до камеры
   дошли позже в составе record-тестов.
 - Нужен comtypes (Windows) — первая попытка без него просто не находит камеру.
 

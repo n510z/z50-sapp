@@ -71,7 +71,7 @@ report, conclusions only from cross-checked regions.
   References: Ekrynox/Nikon-Ekrynox-SDK (MIT, all 3 phases), laoziocean-code/z-cloud-ai
   (verified on Z30, EXPEED 6, PID 0x0452).
 - Our step-1 tools (canonical location — the emulator tree `tools/z50_usb/`): `z50_ptp.py`
-  (WPD transport), `z50_probe.py` (DeviceInfo/events/liveview/service-list), `INSTRUCTION-RU.md` —
+  (WPD transport), `z50_probe.py` (DeviceInfo/events/liveview/service-list), [`INSTRUCTION-RU.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/tools/z50_usb/INSTRUCTION-RU.md) —
   verified on the PC (device enumeration, DeviceInfo parser); camera-side verification happened
   later as part of the recording tests.
 - comtypes (Windows) is required — the first attempt without it simply finds no camera.

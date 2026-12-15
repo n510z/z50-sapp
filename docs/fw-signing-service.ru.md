@@ -182,11 +182,11 @@ https://simeonpilgrim.com/blog/2021/08/07/getting-started-disassembling-nikon-fi
 
 | В тексте | Файл исходника |
 |---|---|
-| док 08 | `08-HWPROBE-AND-LINUX-RU.md` |
-| док 17 | `17-SAPP-BOOTLOADER-RU.md` |
-| док 18 | `18-EXMCU-POWER-RU.md` |
-| док 19 | `19-BRICK-RECOVERY-RU.md` |
-| док 20 | `20-SAPP-AUDIT-RU.md` |
-| док 21 | `21-EMULATOR-BOOT-CHAIN-RU.md` |
-| док 22 | `22-LINUX-SAPP-FINDINGS-2026-11-20-RU.md` |
-| док 32 | `32-SAPP-FW-SIGNING-SERVICE-RU.md` — настоящий документ |
+| док 08 | [`08-HWPROBE-AND-LINUX-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/08-HWPROBE-AND-LINUX-RU.md) |
+| док 17 | [`17-SAPP-BOOTLOADER-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/17-SAPP-BOOTLOADER-RU.md) |
+| док 18 | [`18-EXMCU-POWER-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/18-EXMCU-POWER-RU.md) |
+| док 19 | [`19-BRICK-RECOVERY-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/19-BRICK-RECOVERY-RU.md) |
+| док 20 | [`20-SAPP-AUDIT-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/20-SAPP-AUDIT-RU.md) |
+| док 21 | [`21-EMULATOR-BOOT-CHAIN-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/21-EMULATOR-BOOT-CHAIN-RU.md) |
+| док 22 | [`22-LINUX-SAPP-FINDINGS-2026-11-20-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/22-LINUX-SAPP-FINDINGS-2026-11-20-RU.md) |
+| док 32 | [`32-SAPP-FW-SIGNING-SERVICE-RU.md`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/docs/32-SAPP-FW-SIGNING-SERVICE-RU.md) — настоящий документ |
