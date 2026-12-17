@@ -1,28 +1,37 @@
 # z50-sapp — SAPP BRICK RESCUE для Nikon Z50
 
+[English version](README.md)
+
 <!-- quick-start -->
-## Учебный пример на ПК · PC example
+**RU**  SAPP запускает программу с SD-карты до основной прошивки. В этом проекте можно изучить формат SAPP на учебном примере, не подключая камеру.
+
+**EN**  SAPP starts an SD card program before the main firmware. Explore its format with a small example that runs entirely on your PC.
+
+## Проверка на ПК · Check on your PC
 
 | Русский | English |
 |---|---|
-| **Только ПК.** Запустите [пример](example.py) с Python 3.12 и Unicorn. Ожидайте `SAPPTEST.BIN 28 42` и SHA-256. Файл не перезаписывается. | **PC only.** Run the [example](example.py) with Python 3.12 and Unicorn. Expect `SAPPTEST.BIN 28 42` and a SHA-256 digest. The file will not be overwritten. |
-| **Не копируйте этот пример на SD.** В нём бесконечный цикл. Спасение Z5 не подтверждает такой же результат на Z50. Для Linux нужен [отдельный комплект](https://github.com/n510z/z50-linux/releases/tag/retro3-33b2). | **Keep this example off the SD card.** It loops forever. The Z5 recovery result has not been confirmed on the Z50. Linux needs a [separate kit](https://github.com/n510z/z50-linux/releases/tag/retro3-33b2). |
+| Python 3.12, Keystone и Unicorn. [Пример](example.py) складывает 17 и 25 на эмулируемом ARM. | Use Python 3.12, Keystone and Unicorn. The [example](example.py) adds 17 and 25 on an emulated ARM processor. |
+| Ожидайте `SAPP-PASS`, 28 байт и `R0 = 42`. **Не переносите пример на камеру.** В конце программы бесконечный цикл. | Expect `SAPP-PASS`, 28 bytes and `R0 = 42`. **Keep this example off the camera.** The program ends in an infinite loop. |
 
-**PowerShell · из корня проекта / from the repository root**
+**Code → Download ZIP** · Распакуйте проект и откройте PowerShell в папке с [reproduce.py](reproduce.py). / Extract the project and open PowerShell in the folder containing [reproduce.py](reproduce.py).
 
 ```powershell
 py -3.12 -m pip install keystone-engine==0.9.2 unicorn==2.1.4
-py -3.12 example.py
+py -3.12 -B reproduce.py
 ```
+
+**RU**  Для рабочего стола нужен [готовый комплект Linux](https://github.com/n510z/z50-linux/releases/download/retro3-33b2/Z50-Linux-33B2-RETRO3-desktop.zip). Спасение Z5 не подтверждает такой же результат на Z50.
+
+**EN**  For the desktop, use the [Linux kit](https://github.com/n510z/z50-linux/releases/download/retro3-33b2/Z50-Linux-33B2-RETRO3-desktop.zip). Recovery results on the Z5 have not been confirmed on the Z50.
 
 **RU** · [Что такое SAPP](docs/what-is-sapp.ru.md) · [Восстановление](docs/rescue-guide.ru.md) · [Ограничения](docs/forbidden-operations.ru.md)
 
 **EN** · [About SAPP](docs/what-is-sapp.md) · [Recovery](docs/rescue-guide.md) · [Restrictions](docs/forbidden-operations.md)
 
 [Опыты по теме / Related tests (reports in Russian)](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-linux-plan/README.ru.md) · [Все 12 серий / All 12 series](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/README.ru.md)
-<!-- /quick-start -->
 
-[English version](README.md)
+<!-- /quick-start -->
 
 > **[Поддержать проект](https://donatr.ee/zondst/)** · Разработка заняла почти два месяца. Ваша поддержка поможет продолжить исследования Nikon Z50, тестировать новые функции на камере и выпускать обновления.
 
@@ -66,7 +75,7 @@ py -3.12 example.py
 
 Ниже учебный пример для ПК. Он складывает 17 и 25 в регистре R0 и остаётся в цикле. На экране камеры ничего не появится. **Оставьте файл на ПК.** Команда запускает только эмулятор инструкций Unicorn. На камере такой цикл заблокировал бы обычную загрузку.
 
-Откройте PowerShell в новой пустой папке на ПК, установите зависимости и сохраните приведённый ниже код как `example.py`.
+Исходник уже есть в [example.py](example.py). Чтобы сохранить результат в текущей папке, убедитесь, что в ней нет SAPPTEST.BIN.
 
 ```powershell
 py -3.12 -m pip install keystone-engine==0.9.2 unicorn==2.1.4
